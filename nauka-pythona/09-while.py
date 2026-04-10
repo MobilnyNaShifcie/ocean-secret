@@ -1,0 +1,1 @@
+#możesz przewieść 50kg ładunku, pytaj użytkownika o ciężar paczki dopóki ciężar nie przekroczy 50kg

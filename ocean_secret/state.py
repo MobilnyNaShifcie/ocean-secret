@@ -1,0 +1,1 @@
+player = {'inventory':{},'currencies':{'gold': 0 },'cooldowns': {'fishing': 0}}
